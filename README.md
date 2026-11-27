@@ -5,9 +5,10 @@
 
 ## 🤓 About me
 
-- ✈️ I've studied Aerospace Engineering. I'm from Spain, but living and working in Poland.
-- 📚 I'm currently diving into the Data Science and AI world.
-- 🐍 Programing in Python and using SQL.
+- ✈️ Studied Aerospace Engineering.
+- 🌍 From Spain 🇪🇸, living and working in Poland 🇵🇱.
+- 📚 Currently diving into the Data Science and AI world.
+- 🐍 Programing in Python, VBA and using SQL.
 - 📝 Collecting data from databases and using web scraping.
 - 🔧 Performing Feature Engineering on data
 - 📊 Building Dashboards and Data Visualizations with Streamlit.
